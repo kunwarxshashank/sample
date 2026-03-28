@@ -1,1 +1,22 @@
+[
+    {
+        "title": "Join Telegram",
+        "showtitle": "true",
+        "banner": "https://img.freepik.com/premium-vector/join-us-whatsapp-social-media-banner-3d-modern-logo-with-whatsapp-icon_635024-241.jpg",
+        "isexternallink": "true",
+        "url": "https://wa.me/phonenumber"
+    },
+    {
+        "banner": "example.jpg",
+        "isproduct": "true",
+        "url": "https://neardeal.app/product/sg26v336v3e3"
+    },
+     {
+        "title": "Den Mark",
+        "showtitle": "true",
+        "banner": "https://sc04.alicdn.com/kf/He954df44430140028eb31816b6166a43G.png",
+        "isexternallink": "true",
+        "url": "https://neardeal.app/profile/xyz"
+    }
 
+]
