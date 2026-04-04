@@ -1,8 +1,6 @@
 [
     {
-        "title": "Join Telegram",
-        "showtitle": "true",
-        "banner": "https://img.freepik.com/premium-vector/join-us-whatsapp-social-media-banner-3d-modern-logo-with-whatsapp-icon_635024-241.jpg",
+        "banner": "https://raw.githubusercontent.com/kunwarxshashank/sample/refs/heads/main/Summer.png",
         "isexternallink": "true",
         "url": "https://wa.me/phonenumber"
     },
